@@ -90,7 +90,7 @@
           ],
           "exemplo": {
             "rot": "Prospector Agent idea",
-            "texto": "INEMA's open pipeline runs from discovered → qualified → … → gate → sent, with opt-out, a suppression list and one contact per lead. Use its discipline; swap the site redesign for the diagnostic."
+            "texto": "ARCKHÉ AI's open pipeline runs from discovered → qualified → … → gate → sent, with opt-out, a suppression list and one contact per lead. Use its discipline; swap the site redesign for the diagnostic."
           }
         },
         {
@@ -106,7 +106,7 @@
           "sub": "client zero",
           "texto": [
             "Apply the method to your own site and publish the before and after, including what didn't work.",
-            "INEMA tells its own zero: 0 of 52 AI measurements in July, non-branded impressions from 8 to 157, non-branded clicks still at 0 on the club. That convinces more than a testimonial."
+            "ARCKHÉ AI tells its own zero: 0 of 52 AI measurements in July, non-branded impressions from 8 to 157, non-branded clicks still at 0 on the club. That convinces more than a testimonial."
           ]
         }
       ]
@@ -206,7 +206,7 @@
             "You shouldn't show the zero."
           ],
           "certa": 1,
-          "explica": "INEMA shows 0 of 52 in the AIs and 0 non-branded clicks on the club. That's what makes the other numbers believable.",
+          "explica": "ARCKHÉ AI shows 0 of 52 in the AIs and 0 non-branded clicks on the club. That's what makes the other numbers believable.",
           "ref": "passos"
         }
       ]
@@ -341,22 +341,22 @@
       "links": [
         {
           "t": "Professional 2030",
-          "href": "https://eventos.inema.pro/prof2030/",
+          "href": "https://eventos.arckhe.pro/prof2030/",
           "icone": "usuario"
         },
         {
           "t": "Selling with AI Program: clients who come to you",
-          "href": "https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/clientes-que-chegam/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-profissional-v72/formacao-vendas-ia-consultoria-v72/aulas/clientes-que-chegam/",
           "icone": "megafone"
         },
         {
           "t": "Prospector Agent (guide)",
-          "href": "https://inematds.github.io/prospector-agent/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-profissional-v72/guia/",
           "icone": "robo"
         },
         {
           "t": "Course 7 · Systems: build your own open Semrush",
-          "href": "https://inematds.github.io/formacao-inemaseo-sistemas-v72/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-profissional-v72/formacao-inemaseo-sistemas-v72/",
           "icone": "camadas"
         }
       ]

@@ -2,9 +2,9 @@
 
 Curso 6 de 7 da Formação inemaSEO. Público: freelancer, agência ou consultor (EN: "freelancers, agencies and consultants who want to sell and deliver SEO + AI visibility services honestly"). `lado_card` → curso 7 `formacao-inemaseo-sistemas-v72`. `sub` "Formação inemaSEO · curso 6 de 7".
 
-Visão (Profissional 2030, eventos.inema.pro/prof2030): **construir ficou fácil, confiar não**. O profissional vende diagnóstico, plano, acompanhamento medido e ensino — não "posição 1" nem "500 artigos". Ponte: Formação Vendas com IA (curso 2, Consultoria).
+Visão (Profissional 2030, eventos.arckhe.pro/prof2030): **construir ficou fácil, confiar não**. O profissional vende diagnóstico, plano, acompanhamento medido e ensino — não "posição 1" nem "500 artigos". Ponte: Formação Vendas com IA (curso 2, Consultoria).
 
-Fontes (não alteradas): `~/projetos/inemaseo-metodo` (METODO "máquina com agentes", "Plano B"; CHECKLIST; `tools/auditoria.sh`), `~/projetos/inemaseo` (`docs/ESTRATEGIA_REFERENCIA_ECOSSISTEMA.md` §4 roadmap e "O que NÃO fazer"; `docs/PLANO_EXECUCAO_SEO.md` §7, §8, anexo D; `scripts/gsc_relatorio_semanal.py`; `reports/semana-2026-10-11.md`; `reports/baseline-2026-09-23.md`), `~/projetos/aiv2026/playbook-aeo-geo.md` (F0, F4, "Resumo comercial"), `~/projetos/inemaseo-sistemas` (auditor, agente-ready e `exemplos/` de 19/10/2026), `~/projetos/prospector-agent/README.md`, área prof2030, pesquisa `wifi/longrun/2026-10-19-formacao-inemaseo-v72/` (TENDENCIAS §7 e item 13; REVISAO §4.2). Números do INEMA só da lista "Casos reais" do BRIEF (mais os exemplos reais do inemaseo-sistemas, autorizados como modelo de relatório).
+Fontes (não alteradas): `~/projetos/inemaseo-metodo` (METODO "máquina com agentes", "Plano B"; CHECKLIST; `tools/auditoria.sh`), `~/projetos/inemaseo` (`docs/ESTRATEGIA_REFERENCIA_ECOSSISTEMA.md` §4 roadmap e "O que NÃO fazer"; `docs/PLANO_EXECUCAO_SEO.md` §7, §8, anexo D; `scripts/gsc_relatorio_semanal.py`; `reports/semana-2026-10-11.md`; `reports/baseline-2026-09-23.md`), `~/projetos/aiv2026/playbook-aeo-geo.md` (F0, F4, "Resumo comercial"), `~/projetos/inemaseo-sistemas` (auditor, agente-ready e `exemplos/` de 19/10/2026), `~/projetos/prospector-agent/README.md`, área prof2030, pesquisa `wifi/longrun/2026-10-19-formacao-inemaseo-v72/` (TENDENCIAS §7 e item 13; REVISAO §4.2). Números do ARCKHÉ AI só da lista "Casos reais" do BRIEF (mais os exemplos reais do inemaseo-sistemas, autorizados como modelo de relatório).
 
 ## As 8 aulas
 
@@ -36,15 +36,15 @@ Personagem: dona de clínica de fisioterapia com site (ficção rotulada). Ensin
 Somas: direto 2+2+2+2 = 8; desvio 2+1+1+2+2 = 8 (não passa). Máximo = 8.
 
 ## Decisões tomadas sozinho
-- Saídas reais do auditor e do agente-ready (inema.club, 19/10/2026, `inemaseo-sistemas/exemplos/`) entram na aula 2 com selo "real", como modelo de relatório; o ensino das ferramentas fica no curso 7.
-- `gsc_relatorio_semanal.py` vive no repo de trabalho (privado) do INEMA: a aula 6 mostra o uso e a saída real de 11/10, sem link para o script.
+- Saídas reais do auditor e do agente-ready (arckhe, 19/10/2026, `inemaseo-sistemas/exemplos/`) entram na aula 2 com selo "real", como modelo de relatório; o ensino das ferramentas fica no curso 7.
+- `gsc_relatorio_semanal.py` vive no repo de trabalho (privado) do ARCKHÉ AI: a aula 6 mostra o uso e a saída real de 11/10, sem link para o script.
 - Bateria F0 do aiv2026 previa automação por API; aqui, pela régua de 2026, é manual (20–30 perguntas, 4–5 assistentes, todo mês).
 - Metas numéricas do PLANO_EXECUCAO (impressões, cliques por fase) eram hipóteses e não entram; a aula 3 ensina que meta de plano é hipótese a recalibrar no dia 30.
 - Prospector Agent entra só como ideia de descoberta + portão humano; a venda de redesenho em massa é mostrada como construção que perde valor (prof2030).
 - Faixas de preço: só as de TENDENCIAS §7 (US$ 500–7.500 auditoria; mensal de pequena empresa US$ 2.000–6.000), "de fornecedores dos EUA, adapte ao seu mercado". Preço detalhado aponta para o curso 2 de Vendas com IA.
 
 ## Resultado (19/10/2026)
-- Publicado: https://inematds.github.io/formacao-inemaseo-profissional-v72/ (PT, /en/, /es/ → 200).
+- Publicado: https://linnoff88-dev.github.io/arckhe-formacao-seo-profissional-v72/ (PT, /en/, /es/ → 200).
 - Portão: `validar.py --links` OK em PT/EN/ES, exceto o link para o curso 5 (`formacao-inemaseo-agentes-v72`, ainda não publicado); `conferir-tela.cjs` 27 páginas × 2 larguras OK, simconversa 8 de 8.
 - Imagens: 10/10 pelo Codex na 1ª tentativa, nenhuma reserva flux.
 - Tradução: 1009 textos por idioma (Sonnet 5.5 da assinatura). Correções à mão (JSON + cache): bloco-modelo do diagnóstico voltou meio PT no ES; objetivo ES da aula 5 passou de 160; CSV com `[https://...]` recusado → placeholder sem URL.

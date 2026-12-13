@@ -96,8 +96,8 @@
             "Impresión sin marca subiendo y clic en cero significa que gente nueva está viendo el sitio y todavía no hace clic: el próximo paso es posición y título."
           ],
           "exemplo": {
-            "rot": "En INEMA",
-            "texto": "Semana del 05 al 11/10: inema.club con 0 clics sin marca y 157 impresiones sin marca (eran 8 cuatro semanas antes). En inema.pro, los 2 primeros clics sin marca, de búsquedas como \"curso jev\"."
+            "rot": "En ARCKHÉ AI",
+            "texto": "Semana del 05 al 11/10: arckhe con 0 clics sin marca y 157 impresiones sin marca (eran 8 cuatro semanas antes). En arckhe.pro, los 2 primeros clics sin marca, de búsquedas como \"curso jev\"."
           }
         },
         {
@@ -113,7 +113,7 @@
     {
       "tipo": "codigo",
       "titulo": "El informe semanal y el modelo del mensual",
-      "sub": "El script es del repositorio de trabajo de INEMA (no público); el formato sirve de modelo. Sin credencial, la misma tabla sale a mano desde el panel.",
+      "sub": "El script es del repositorio de trabajo de ARCKHÉ AI (no público); el formato sirve de modelo. Sin credencial, la misma tabla sale a mano desde el panel.",
       "blocos": [
         {
           "rot": "Terminal · informe de la semana con lo que ya está en data/gsc",
@@ -131,7 +131,7 @@
         "abas": [
           {
             "rot": "Semana hasta el 11/10/2026 (totales)",
-            "html": "<table><tr><th>sitio</th><th>total</th><th>marca</th><th>sin marca</th><th>consultas sin marca</th></tr><tr><td>inema.club</td><td>114/702</td><td>87/238</td><td>0/157</td><td>51</td></tr><tr><td>inema.pro</td><td>11/761</td><td>5/116</td><td>2/293</td><td>52</td></tr></table><p>Clics/impresiones. Generado el 13/10/2026 por gsc_relatorio_semanal.py.</p>"
+            "html": "<table><tr><th>sitio</th><th>total</th><th>marca</th><th>sin marca</th><th>consultas sin marca</th></tr><tr><td>arckhe</td><td>114/702</td><td>87/238</td><td>0/157</td><td>51</td></tr><tr><td>arckhe.pro</td><td>11/761</td><td>5/116</td><td>2/293</td><td>52</td></tr></table><p>Clics/impresiones. Generado el 13/10/2026 por gsc_relatorio_semanal.py.</p>"
           },
           {
             "rot": "Indexación (inspección del 13/10)",
@@ -180,7 +180,7 @@
             "Dice que Google tiene un problema."
           ],
           "certa": 1,
-          "explica": "Fue el caso de inema.club: de 8 a 157 impresiones sin marca en cuatro semanas, con 0 clics. El cero dicho con el contexto mantiene la confianza.",
+          "explica": "Fue el caso de arckhe: de 8 a 157 impresiones sin marca en cuatro semanas, con 0 clics. El cero dicho con el contexto mantiene la confianza.",
           "ref": "passos",
           "cert": true
         },
@@ -217,7 +217,7 @@
             "Que es culpa del cliente."
           ],
           "certa": 1,
-          "explica": "En INEMA, 13 de 14 indexadas; la que faltaba era /eventos/. Un estado con acción pendiente es información útil, no una alarma.",
+          "explica": "En ARCKHÉ AI, 13 de 14 indexadas; la que faltaba era /eventos/. Un estado con acción pendiente es información útil, no una alarma.",
           "ref": "codigo"
         }
       ]
@@ -246,22 +246,22 @@
       "links": [
         {
           "t": "Curso 3 · Medición y Rutina: el export semanal",
-          "href": "https://inematds.github.io/formacao-inemaseo-medicao-v72/aulas/export-semanal/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-profissional-v72/formacao-inemaseo-medicao-v72/aulas/export-semanal/",
           "icone": "grafico"
         },
         {
           "t": "gsc_semanal.py (abierto)",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/tools/gsc_semanal.py",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/tools/gsc_semanal.py",
           "icone": "terminal"
         },
         {
           "t": "Curso 7 · Sistemas: historial más allá de los 16 meses",
-          "href": "https://inematds.github.io/formacao-inemaseo-sistemas-v72/aulas/gsc-historico/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-profissional-v72/formacao-inemaseo-sistemas-v72/aulas/gsc-historico/",
           "icone": "camadas"
         },
         {
           "t": "Ventas con IA: comunicación e informe de una página",
-          "href": "https://inematds.github.io/formacao-vendas-ia-consultoria-v72/aulas/comunicacao/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-profissional-v72/formacao-vendas-ia-consultoria-v72/aulas/comunicacao/",
           "icone": "chat"
         }
       ]
